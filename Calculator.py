@@ -1,0 +1,17 @@
+a=float(input("Enter Nepali gpa :"))
+b=float(input("Enter Nepali practical gpa :"))
+c=float(input("Enter English gpa :"))
+d=float(input("Enter English practical gpa :"))
+e=float(input("Enter Math gpa :"))
+f=float(input("Enter Math practical gpa :"))
+g=float(input("Enter Science gpa :"))
+h=float(input("Enter Science practical gpa :"))
+i=float(input("Enter Opt.math gpa :"))
+j=float(input("Enter Opt.math practical gpa :"))
+k=float(input("Enter Samajik gpa :"))
+l=float(input("Enter Samajik practical gpa :"))
+m=float(input("Enter Computer gpa :"))
+n=float(input("Enter Computer practical gpa :"))
+
+Total_GPA=(3.75*a + 1.25*b + 3.75*c + 1.25*d + 3.75*e + 1.25*f + 3.75*g + 1.25*h + 3*i + 1*j + 3.*k + 1*l + 2*m +2*n)/32
+print(Total_GPA)
